@@ -1,26 +1,23 @@
 class Solution {
+    
+    int solve(vector<int>&arr, int i,int prev,vector<vector<int>>&dp){
+        if( i>=arr.size())return 0;
+
+         if(dp[i][prev+1] != INT_MIN)return dp[i][prev+1];
+        // take 
+        int take=0;
+        if(  prev ==-1 || arr[i]>arr[prev] )
+         take=1+solve(arr,i+1,i,dp);
+         
+         int ntake=solve(arr,i+1,prev,dp);
+
+        return dp[i][prev+1] = max(take, ntake);
+    }
 public:
     int lengthOfLIS(vector<int>& arr) {
-
-        int n = arr.size();
-       return solve(arr,n);
-    }
-int solve(vector<int>&arr,int n){
-        if( n==0)return 0;
-        vector<int>ans;
-        ans.push_back(arr[0]);
-        for(int i=1; i<n; i++){
-            if(arr[i]>ans.back())
-            ans.push_back(arr[i]);
-            else{
-                // find index of just bada element in ans
-                int index=lower_bound(ans.begin(),ans.end(),arr[i])-ans.begin();
-                ans[index]=arr[i];
-            }
-        }
-        return ans.size();
+        int n=arr.size();
+        vector<vector<int>>dp(n+1,vector<int>(n+1,INT_MIN));
+        return solve(arr,0,-1,dp);
+        
     }
 };
-
-
-
