@@ -1,23 +1,27 @@
 class Solution {
     
-    int solve(vector<int>&arr, int i,int prev,vector<vector<int>>&dp){
-        if( i>=arr.size())return 0;
+    int solve(vector<int>&arr, int n){
+       
 
-         if(dp[i][prev+1] != INT_MIN)return dp[i][prev+1];
-        // take 
-        int take=0;
+        vector<vector<int>>dp(n+1,vector<int>(n+1,0));
+        for(int i=n-1; i>=0; i--){
+            for(int prev=i-1; prev>=-1; prev--){
+            int take=0;
         if(  prev ==-1 || arr[i]>arr[prev] )
-         take=1+solve(arr,i+1,i,dp);
+         take=1+dp[i+1][i+1];
          
-         int ntake=solve(arr,i+1,prev,dp);
+         int ntake=dp[i+1][prev+1];
 
-        return dp[i][prev+1] = max(take, ntake);
+         dp[i][prev+1] = max(take, ntake);
+            }
+        }
+        // take 
+       return dp[0][0];
     }
 public:
     int lengthOfLIS(vector<int>& arr) {
         int n=arr.size();
-        vector<vector<int>>dp(n+1,vector<int>(n+1,INT_MIN));
-        return solve(arr,0,-1,dp);
+        return solve(arr,n);
         
     }
 };
