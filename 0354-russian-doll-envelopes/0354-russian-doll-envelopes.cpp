@@ -5,30 +5,29 @@ public:
 
         int n = arr.size();
 
-        // Step 1: Sort width ascending, height descending
-        
-        sort(arr.begin(), arr.end(), [](auto &a, auto &b) {
+    // sort width in increasing if same then sort height in increasing order 
+
+        sort(arr.begin(), arr.end(), [](auto &a, auto &b){
             if(a[0] == b[0])
-                return a[1] > b[1];
-
-            return a[0] < b[0];
+            return a[1]>b[1];
+            return a[0]<b[0];
         });
-
-        // Step 2: Find LIS on heights
-        vector<int> lis;
-
-        for(auto &x : arr) {
-
-            int h = x[1];
-
-            auto it = lower_bound(lis.begin(), lis.end(), h);
-
-            if(it == lis.end())
-                lis.push_back(h);
-            else
-                *it = h;
+    
+        vector<int>ans;
+        ans.push_back(arr[0][1]);
+        for(int i=1; i<n; i++){
+            int h=arr[i][1];
+            if(h>ans.back())
+            ans.push_back(h);
+            else{
+                // just bra element ko index 
+                int index=lower_bound(ans.begin(),ans.end(),h)-ans.begin();
+                ans[index]=h;
+            }
         }
-
-        return lis.size();
+        
+       
+        return ans.size();
     }
 };
+
