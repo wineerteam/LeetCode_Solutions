@@ -1,22 +1,37 @@
 class Solution {
     #define ll long long
-
 public:
-    long long maxEnergyBoost(vector<int>& A, vector<int>& B) {
+    long long maxEnergyBoost(vector<int>& a, vector<int>& b) {
         
-        int n=A.size();
-       vector<vector<ll>>dp(n,vector<ll>(2,-1));
-        return max(solve(A,B,0,1,dp),solve(A,B,0,0,dp));
-    }
-    ll solve(vector<int>&a,vector<int>&b,int i, int up,vector<vector<ll>>&dp){
-        if( i>=a.size())return 0;
-        if(dp[i][up] !=-1)return dp[i][up];
-        if(up){
-            return dp[i][up]= a[i]+max(solve(a,b,i+1,1,dp),solve(a,b,i+2,0,dp));
+        int n=a.size();
+        
+        vector<vector<ll>>dp(n,vector<ll>(2,0));
+        
+        //base case fill krte h
+        dp[0][0]=b[0];
+        dp[0][1]=a[0];
+
+        for(int i=1; i<n;i++){
+            // take a
+            ll take1=dp[i-1][1];
+            ll take2=0; // shift 
+            if(i>=2){
+              take2=dp[i-2][0];
+            }
+            
+            dp[i][1]=a[i]+max(take1,take2);
+            
+            // take b
+            ll takeb1=dp[i-1][0];
+            ll takeb2=0;
+            if( i>=2)
+             takeb2=dp[i-2][1];
+             dp[i][0]=b[i]+max(takeb1,takeb2);
+            
+
         }
-        else{
-            return dp[i][up] =b[i]+max(solve(a,b,i+1,0,dp),solve(a,b,i+2,1,dp));
-        }
-        return 0;
+
+
+        return max(dp[n-1][0],dp[n-1][1]);
     }
 };
