@@ -3,18 +3,27 @@ class Solution {
  int n;
     int solve(vector<int>&arr,int start,int end){
   
-        vector<int>dp(n+2,0);
+       
+        int prev1=0;
+        int prev2=0;
+
         for(int i=end; i>=start; i--){
-            int take=arr[i]+dp[i+2];
-            int ntake=dp[i+1];
-            dp[i]=max(take,ntake);
+
+            int take=arr[i]+prev2;
+            int ntake=prev1;
+            int curr=max(take,ntake);
+            prev2=prev1;
+            prev1=curr;
         }
-        return dp[start];
+        return prev1;
     }
 
 public:
     int rob(vector<int>& arr) {
+
           n=arr.size();
+        if(n==0)return 0;
+
         if(n==1)return arr[0];
 
          int case1=solve(arr,0,n-2);
@@ -24,4 +33,4 @@ public:
     }
 };
 
-// Tabulation 
+// Tabulation  and space optimization
