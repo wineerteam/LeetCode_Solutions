@@ -1,21 +1,24 @@
 class Solution {
+ 
 public:
     int uniquePaths(int m, int n) {
+         
+     vector<int>prev(n,0);
+     vector<int>curr(n,0);
 
-        int dp[101][101];
-        if( n==1 && m==1)return 1;
-
-        for(int i=0; i<n-1; i++)
-        dp[i][m-1]=1;
-        for(int j=0; j<m-1; j++)
-        dp[n-1][j]=1;
-    
-    for(int i=n-2; i>=0; i--){
-        for(int j=m-2; j>=0; j--){
-            dp[i][j]=dp[i+1][j]+dp[i][j+1];
+      for(int i=0; i<m; i++){
+        for(int j=0; j<n; j++){
+         if( i==0 || j==0){  // 1ST ROW OR 1ST COL ME JANE KE ONLY ONE WAY H.. SO FILL 1
+            curr[j]=1;
+         }
+         else
+           curr[j]=curr[j-1]+prev[j];
         }
-    }
-    return dp[0][0];
-        
+        prev=curr;
+      }
+
+      return prev[n-1];
     }
 };
+
+//  TABULATION AND SPACE OPTIMIZATION   
