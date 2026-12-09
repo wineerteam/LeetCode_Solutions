@@ -1,37 +1,44 @@
 class Solution {
-    int dp[101][101];
-    int n,m;
-    int solve(vector<vector<int>>& arr,int i,int j){
-        if( i>=n || j>=m ||i<0 ||j<0 )return 1e9;
-
-        if( i==n-1)
-        return arr[i][j];
-
-       if( dp[i][j] !=-100000)return dp[i][j];
-
-        int left=solve(arr,i+1,j-1);
-        int dwn=solve(arr,i+1,j);
-        int rght=solve(arr,i+1,j+1);
-
-        return dp[i][j]=arr[i][j]+min({left,dwn,rght});
-    }
 public:
     int minFallingPathSum(vector<vector<int>>& arr) {
-        
-        // memset(dp,-100000,sizeof(dp));
+        int n=arr.size();
+        int m=arr[0].size();
 
-        for(int i = 0; i < 101; i++) {
-    for(int j = 0; j < 101; j++) {
-        dp[i][j] = -100000;
-    }
-}
-        int ans=INT_MAX;
-        n=arr.size();
-        m=arr[0].size();
+       
 
-        for(int j=0; j<m; j++){
-            ans=min(ans,solve(arr,0,j));
+        vector<int>prev(m+1,0);
+        vector<int>curr(m+1,0);
+
+        for(int j=0;j<m;j++){   // base case 
+            prev[j]=arr[0][j];
         }
+
+
+      
+        for(int i=1;i<n;i++){   // TABULATION
+            for(int j=0;j<m;j++){
+                int l=1e9,r=1e9;
+                int d=prev[j];
+               
+                if(j>0)
+                l=prev[j-1];
+
+                if(j<m-1)
+                r=prev[j+1];
+                curr[j]=arr[i][j]+min({l,d,r});
+            }
+            prev=curr;
+        }
+
+        // Minimum from last row
+        int ans=INT_MAX;
+
+        for(int j=0;j<m;j++){
+            ans=min(ans,prev[j]);
+        }
+
         return ans;
     }
 };
+
+// TABULATION AND SPACE OPTIMIZATIONS
