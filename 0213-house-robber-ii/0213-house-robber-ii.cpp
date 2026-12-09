@@ -1,23 +1,27 @@
+
 class Solution {
-    int dp[101];
-    int ans(vector<int>&arr,int i, int sz){
-        if(i>sz)return 0;
-        if(dp[i]!=-1)return dp[i];
-        int take=arr[i]+ans(arr,i+2,sz);
-        int ntake=ans(arr,i+1,sz);
-        return dp[i]= max(take,ntake);
+ int n;
+    int solve(vector<int>&arr,int start,int end){
+  
+        vector<int>dp(n+2,0);
+        for(int i=end; i>=start; i--){
+            int take=arr[i]+dp[i+2];
+            int ntake=dp[i+1];
+            dp[i]=max(take,ntake);
+        }
+        return dp[start];
     }
+
 public:
     int rob(vector<int>& arr) {
-        memset(dp,-1,sizeof(dp));
-    int n=arr.size();
-    
-    if(n==1)return arr[0];
-    if(n==0)return 0;
-    int case2=ans(arr,0,n-2);
-     memset(dp,-1,sizeof(dp));
-    int case1=ans(arr,1,n-1);
+          n=arr.size();
+        if(n==1)return arr[0];
 
-        return max(case2,case1);
+         int case1=solve(arr,0,n-2);
+        int case2=solve(arr,1,n-1);
+       int ans=max(case1,case2);
+        return ans;
     }
 };
+
+// Tabulation 
