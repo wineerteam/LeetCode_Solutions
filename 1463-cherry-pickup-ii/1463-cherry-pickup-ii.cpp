@@ -5,12 +5,11 @@ public:
 
         int n=arr[0].size();
         int m=arr.size();
-        int dp[71][71][71];
-        for(int c1=0;c1<n;c1++){
-            for(int c2=0;c2<n;c2++){
-                dp[m][c1][c2]=0;
-            }
-        }
+        // int dp[71][71][71];
+
+          vector<vector<int>>next(n,vector<int>(n,0));
+          vector<vector<int>>curr(n,vector<int>(n,0));
+
 
         for(int r=m-1;r>=0;r--){
             for(int c1=0;c1<n;c1++){
@@ -32,15 +31,19 @@ public:
                                nc2>=0 && nc2<n){
 
                                 ans=max(ans,
-                                dp[r+1][nc1][nc2]);
+                                next[nc1][nc2]);
                             }
                         }
                     }
-                    dp[r][c1][c2]=chery+ans;
+                    curr[c1][c2]=chery+ans;
                 }
             }
+            next=curr;
         }
-        return dp[0][0][n-1];
+        return next[0][n-1];
     }
 };
-  // tabulation .. 
+
+
+// tabulation with Space optimizations done..
+  
