@@ -1,33 +1,24 @@
 class Solution {
-   
 public:
     int maxProfit(vector<int>& pr) {
         int n=pr.size();
-        vector<vector<int>>dp(n,vector<int>(2,-1));
-        return solve( pr,0,true,dp);
-    }
-    int solve( vector<int>&pr, int i,bool buy,vector<vector<int>>&dp){
-        if(i>=pr.size())return 0;
-        if(dp[i][buy] !=-1 )return dp[i][buy];
+       if( n==0 ||  n==1)return 0;
 
-      int profit=0;
-        // buy 
-        if(buy){
-            int take=solve(pr,i+1,false,dp)-pr[i];
-            int not_buy=solve(pr,i+1,true,dp);  //  next call for buy current hum ne buy nhi kiya h
-           profit=max({profit,take,not_buy});
-        }
-        else{
-            ///////// Selling  kr diya to buy ke liye call krna h. with colldown condition
-            
-            int sell = pr[i];
+        vector<int>dp(n+1,0);
+        dp[0]=0; // no profit
+        dp[1]=max(0,pr[1]-pr[0]); // 0 handle -ve profit
 
-             if(i+2 < pr.size()) {
-                    sell += solve(pr, i+2, true,dp);
-                                                   }
-            int not_sell=solve(pr,i+1,false,dp); // abhi sell nhi kiya h so call sell
-            profit=max({profit,sell,not_sell});
+        for(int i=2; i<n; i++){
+            dp[i]=dp[i-1];
+            for(int j=0; j<=i-1; j++){
+
+                int prev_profit=( j-2>=0) ? dp[j-2]: 0; // safe index access
+
+                dp[i]=max(dp[i],pr[i]-pr[j]+prev_profit);
+            }
         }
-        return dp[i][buy]=profit;
+        return dp[n-1];
     }
 };
+
+// 
