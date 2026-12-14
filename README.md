@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/wineerteam/DSA-LeetCode/tree/master/1899-merge-triplets-to-form-target-triplet) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/wineerteam/DSA-LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2040-kth-smallest-product-of-two-sorted-arrays](https://github.com/wineerteam/DSA-LeetCode/tree/master/2040-kth-smallest-product-of-two-sorted-arrays) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/wineerteam/DSA-LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2090-k-radius-subarray-averages](https://github.com/wineerteam/DSA-LeetCode/tree/master/2090-k-radius-subarray-averages) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/wineerteam/DSA-LeetCode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2402-meeting-rooms-iii](https://github.com/wineerteam/DSA-LeetCode/tree/master/2402-meeting-rooms-iii) |
@@ -219,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1463-cherry-pickup-ii](https://github.com/wineerteam/DSA-LeetCode/tree/master/1463-cherry-pickup-ii) |
 | [1626-best-team-with-no-conflicts](https://github.com/wineerteam/DSA-LeetCode/tree/master/1626-best-team-with-no-conflicts) |
 | [1771-maximize-palindrome-length-from-subsequences](https://github.com/wineerteam/DSA-LeetCode/tree/master/1771-maximize-palindrome-length-from-subsequences) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/wineerteam/DSA-LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2684-maximum-number-of-moves-in-a-grid](https://github.com/wineerteam/DSA-LeetCode/tree/master/2684-maximum-number-of-moves-in-a-grid) |
 | [2787-ways-to-express-an-integer-as-sum-of-powers](https://github.com/wineerteam/DSA-LeetCode/tree/master/2787-ways-to-express-an-integer-as-sum-of-powers) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/wineerteam/DSA-LeetCode/tree/master/3186-maximum-total-damage-with-spell-casting) |
@@ -519,6 +521,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1289-minimum-falling-path-sum-ii](https://github.com/wineerteam/DSA-LeetCode/tree/master/1289-minimum-falling-path-sum-ii) |
 | [1301-number-of-paths-with-max-score](https://github.com/wineerteam/DSA-LeetCode/tree/master/1301-number-of-paths-with-max-score) |
 | [1463-cherry-pickup-ii](https://github.com/wineerteam/DSA-LeetCode/tree/master/1463-cherry-pickup-ii) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/wineerteam/DSA-LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2684-maximum-number-of-moves-in-a-grid](https://github.com/wineerteam/DSA-LeetCode/tree/master/2684-maximum-number-of-moves-in-a-grid) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/wineerteam/DSA-LeetCode/tree/master/3286-find-a-safe-walk-through-a-grid) |
 ## Shortest Path
