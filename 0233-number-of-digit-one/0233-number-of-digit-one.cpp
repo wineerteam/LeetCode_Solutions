@@ -1,0 +1,25 @@
+class Solution {
+    #define ll long long
+    int dp[12][2][12];
+    int solve(string& s,int idx,int tight,int cnt ){
+        if(idx==s.size())return cnt;
+        if(dp[idx][tight][cnt] !=-1)return dp[idx][tight][cnt];
+       
+       int ans=0;
+       int limit=(tight==1?s[idx]-'0':9);
+
+       for(int i=0; i<=limit; i++){
+        int updatecnt=cnt+(i==1?1:0);
+        ans+=solve(s,idx+1,(tight &(i==s[idx]-'0')) ,updatecnt);
+       }
+
+        return dp[idx][tight][cnt]=ans;
+    }
+public:
+    int countDigitOne(int n) {
+        string s=to_string(n);
+
+        memset(dp,-1,sizeof(dp));
+        return solve(s,0,1,0);
+    }
+};
