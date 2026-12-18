@@ -1,25 +1,36 @@
 class Solution {
-    bool valid(int n){
-        bool flag=false;
+     
+    int solve( int n){
+        if(n==0)
+        return 0;
 
-        while(n>0){
-            int rem = n%10;
-            
-            if(rem==4 || rem ==7 || rem ==3)return false;
+        int rem=solve(n/10);
+        int d=n%10;
+        int check;
 
-            if( rem==2 || rem==5 || rem==6 || rem==9)
-              flag=true;
+        if( d==0 || d==1 || d==8)
+        check= 0;
+       else if(d==2 || d==5 || d==6 || d==9)
+       check=1;
+        else
+           return 2;
+        
 
-              n/=10;
-        }
-        return flag;
+        if( rem==0 && check==0)
+        return 0;
+
+        if( rem==2 || check==2)
+        return 2;
+
+        return 1;
+
     }
 public:
     int rotatedDigits(int n) {
 
-        int ans=0;
-        for(int i=1  ; i<=n; i++){
-            if(valid(i))ans++;
+int ans=0;
+        for(int i=1; i<=n; i++){
+           if( solve(i)==1)ans++;
         }
         
         return ans;
