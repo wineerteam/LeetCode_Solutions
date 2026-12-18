@@ -1,41 +1,46 @@
 class Solution {
-
-    int dp[10000+1];
-     
-    int solve( int n){
-        if(n==0)
-        return 0;
-        
-        if(dp[n] !=-1)return dp[n];
-        int rem=solve(n/10);
-        int d=n%10;
-        int check;
-
-        if( d==0 || d==1 || d==8)
-        check= 0;
-       else if(d==2 || d==5 || d==6 || d==9)
-       check=1;
-        else
-           return dp[n]=2;
-        
-
-        if( rem==0 && check==0)
-        return dp[n]=0;
-
-        if( rem==2 || check==2)
-        return  dp[n]=2;
-
-        return  dp[n]=1;
-
-    }
 public:
     int rotatedDigits(int n) {
-            memset(dp,-1,sizeof(dp));
-       int ans=0;
+           
+         int cnt=0;
+         vector<int>dp(n+1);
+         dp[0]=0;
+
         for(int i=1; i<=n; i++){
-           if( solve(i)==1)ans++;
+            
+            int rem=dp[i/10];
+            if(rem==2){
+            dp[i]=2;
+            continue;}
+            int d=i%10;
+            int check;
+
+
+             if( d==0 || d==1 || d==8)
+              check= 0;
+       else if(d==2 || d==5 || d==6 || d==9)
+            check=1;
+        else{
+            dp[i]=2;
+            continue;
+            }
+
+            if( rem==0 && check==0){
+               dp[i]=0;
+               continue;
+                }
+            else
+            dp[i]=1;
+            if( rem==2 || check==2){
+            dp[i]=2;
+      
+                  }
+        
+           if(dp[i]==1)cnt++;
         }
         
-        return ans;
+        return cnt;
     }
 };
+
+// memoizations  time ans space complexity is o(n)
