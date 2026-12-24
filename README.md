@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0494-target-sum](https://github.com/wineerteam/DSA-LeetCode/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/wineerteam/DSA-LeetCode/tree/master/0518-coin-change-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/wineerteam/DSA-LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
+| [0542-01-matrix](https://github.com/wineerteam/DSA-LeetCode/tree/master/0542-01-matrix) |
 | [0628-maximum-product-of-three-numbers](https://github.com/wineerteam/DSA-LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0646-maximum-length-of-pair-chain](https://github.com/wineerteam/DSA-LeetCode/tree/master/0646-maximum-length-of-pair-chain) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/wineerteam/DSA-LeetCode/tree/master/0673-number-of-longest-increasing-subsequence) |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0494-target-sum](https://github.com/wineerteam/DSA-LeetCode/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/wineerteam/DSA-LeetCode/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/wineerteam/DSA-LeetCode/tree/master/0518-coin-change-ii) |
+| [0542-01-matrix](https://github.com/wineerteam/DSA-LeetCode/tree/master/0542-01-matrix) |
 | [0576-out-of-boundary-paths](https://github.com/wineerteam/DSA-LeetCode/tree/master/0576-out-of-boundary-paths) |
 | [0583-delete-operation-for-two-strings](https://github.com/wineerteam/DSA-LeetCode/tree/master/0583-delete-operation-for-two-strings) |
 | [0646-maximum-length-of-pair-chain](https://github.com/wineerteam/DSA-LeetCode/tree/master/0646-maximum-length-of-pair-chain) |
@@ -502,6 +504,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/wineerteam/DSA-LeetCode/tree/master/0200-number-of-islands) |
 | [0279-perfect-squares](https://github.com/wineerteam/DSA-LeetCode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/wineerteam/DSA-LeetCode/tree/master/0322-coin-change) |
+| [0542-01-matrix](https://github.com/wineerteam/DSA-LeetCode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/wineerteam/DSA-LeetCode/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/wineerteam/DSA-LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0733-flood-fill](https://github.com/wineerteam/DSA-LeetCode/tree/master/0733-flood-fill) |
@@ -551,6 +554,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/wineerteam/DSA-LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/wineerteam/DSA-LeetCode/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/wineerteam/DSA-LeetCode/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/wineerteam/DSA-LeetCode/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/wineerteam/DSA-LeetCode/tree/master/0733-flood-fill) |
 | [0741-cherry-pickup](https://github.com/wineerteam/DSA-LeetCode/tree/master/0741-cherry-pickup) |
 | [0931-minimum-falling-path-sum](https://github.com/wineerteam/DSA-LeetCode/tree/master/0931-minimum-falling-path-sum) |
