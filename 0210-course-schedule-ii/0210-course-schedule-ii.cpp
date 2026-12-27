@@ -1,55 +1,45 @@
 class Solution {
-     bool dfs(int node, vector<int>& vis, stack<int>& st,
-             vector<vector<int>>& adj) {
-        
-        vis[node] = 1;
-        
-        for(auto it : adj[node]) {
-            
-            if(vis[it] == 1)
-                return false;
-                
-            if(vis[it] == 0) {
-                if(!dfs(it, vis, st, adj))
-                    return false;
-            }
-        }
-        
-        vis[node] = 2;
-        st.push(node);
-        
-        return true;
-    }
-    
 public:
     vector<int> findOrder(int n, vector<vector<int>>& pre) {
-        vector<vector<int>>adj(n);
-
-         for(auto it:pre){
-               int u=it[0];
-               int v=it[1];
-               adj[v].push_back(u);
+    vector<vector<int>>adj(n);
+        
+           for(auto it:pre){
+            int u=it[0];
+            int v=it[1];
+            adj[v].push_back(u);
+           }
+        
+           // apply topological sort
+           // find indegree
+           vector<int>ind(n,0);
+           for(int i=0; i<n; i++){
+             for(auto it:adj[i]){
+                ind[it]++;
+             }
            }
 
-                  int v=adj.size();
-                   vector<int>vis(n,0);
-                   stack<int>st;
+           // fill in q all 0 ind 
+           queue<int>q;
+           for(int i=0; i<n; i++){
+            if(ind[i]==0)q.push(i);
+           }
 
-                   for(int i=0;i<n; i++){
-                       if(!vis[i])
-                       if(!dfs(i,vis,st,adj))
-                       return {};
-                   }
+           // apply bfs 
+        //    int cnt=0;
+           vector<int>topo;
+           while(!q.empty()){
+            int node=q.front();
+            q.pop();
+            // cnt++;
+            topo.push_back(node);
+            for(auto it:adj[node]){
+                ind[it]--;
+                if(ind[it]==0)q.push(it);
+            }
+           }
 
-                   vector<int>topo;
-
-                   while(!st.empty()){
-                       topo.push_back(st.top());
-                       st.pop();
-                   }
-
-                  return topo;
-                
-        }
-    };
-
+           if( topo.size() == n)return topo;
+           return {};
+        
+    }
+};
