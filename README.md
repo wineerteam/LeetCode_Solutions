@@ -261,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/wineerteam/DSA-LeetCode/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/wineerteam/DSA-LeetCode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/wineerteam/DSA-LeetCode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0126-word-ladder-ii](https://github.com/wineerteam/DSA-LeetCode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/wineerteam/DSA-LeetCode/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/wineerteam/DSA-LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0268-missing-number](https://github.com/wineerteam/DSA-LeetCode/tree/master/0268-missing-number) |
@@ -413,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0093-restore-ip-addresses](https://github.com/wineerteam/DSA-LeetCode/tree/master/0093-restore-ip-addresses) |
 | [0115-distinct-subsequences](https://github.com/wineerteam/DSA-LeetCode/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/wineerteam/DSA-LeetCode/tree/master/0125-valid-palindrome) |
+| [0126-word-ladder-ii](https://github.com/wineerteam/DSA-LeetCode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/wineerteam/DSA-LeetCode/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/wineerteam/DSA-LeetCode/tree/master/0131-palindrome-partitioning) |
 | [0392-is-subsequence](https://github.com/wineerteam/DSA-LeetCode/tree/master/0392-is-subsequence) |
@@ -511,6 +513,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/wineerteam/DSA-LeetCode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+| [0126-word-ladder-ii](https://github.com/wineerteam/DSA-LeetCode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/wineerteam/DSA-LeetCode/tree/master/0127-word-ladder) |
 | [0200-number-of-islands](https://github.com/wineerteam/DSA-LeetCode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/wineerteam/DSA-LeetCode/tree/master/0207-course-schedule) |
@@ -729,6 +732,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/wineerteam/DSA-LeetCode/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/wineerteam/DSA-LeetCode/tree/master/0090-subsets-ii) |
 | [0093-restore-ip-addresses](https://github.com/wineerteam/DSA-LeetCode/tree/master/0093-restore-ip-addresses) |
+| [0126-word-ladder-ii](https://github.com/wineerteam/DSA-LeetCode/tree/master/0126-word-ladder-ii) |
 | [0131-palindrome-partitioning](https://github.com/wineerteam/DSA-LeetCode/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/wineerteam/DSA-LeetCode/tree/master/0216-combination-sum-iii) |
 | [0473-matchsticks-to-square](https://github.com/wineerteam/DSA-LeetCode/tree/master/0473-matchsticks-to-square) |
@@ -941,5 +945,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bidirectional Search
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/wineerteam/DSA-LeetCode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/wineerteam/DSA-LeetCode/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
