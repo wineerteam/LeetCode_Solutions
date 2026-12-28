@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3842-toggle-light-bulbs](https://github.com/wineerteam/DSA-LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/wineerteam/DSA-LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/wineerteam/DSA-LeetCode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/wineerteam/DSA-LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -490,6 +491,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3699-number-of-zigzag-arrays-i](https://github.com/wineerteam/DSA-LeetCode/tree/master/3699-number-of-zigzag-arrays-i) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/wineerteam/DSA-LeetCode/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/wineerteam/DSA-LeetCode/tree/master/3739-count-subarrays-with-majority-element-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/wineerteam/DSA-LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Segment Tree
 |  |
 | ------- |
