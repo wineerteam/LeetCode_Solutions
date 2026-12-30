@@ -4,6 +4,7 @@ public:
         
 
         vector<vector<pair<int,int>>>adj(n);
+        // vector<pair<int,int>>adj(n);
         
         for(auto it:flg){
             int u=it[0];
@@ -14,28 +15,27 @@ public:
 
         vector<int>dist(n,1e9);  
         dist[src]=0;
-
-          // priority queue me cst,src,k
-        //   priority_queue<pair<int,pair<int,int>>,vector<pair<int,pair<int,int>>>,greater<pair<int,pair<int,int>>>>pq;
           queue<pair<int,pair<int,int>>>pq;
-        //   pair<int,pair<int,int>>
+          // stops ,src,dist
          pq.push({0,{src,0}});
 
          while(!pq.empty()){
-            int dis=pq.front().first;
-            int node=pq.front().second.first;
-            int steps=pq.front().second.second;
+            auto it=pq.front();
             pq.pop();
+            int stops=it.first;
+            int node=it.second.first;
+            int cost=it.second.second;
+            
 
-            if( steps>k)continue;
+            if( stops>k)continue;
 
-            for(auto it:adj[node]){
-                int adjnode=it.first;
-                int wt=it.second;
+            for(auto iter:adj[node] ){
+                int adjnode=iter.first;
+                int wt=iter.second;
 
-                if( wt+dis<dist[adjnode]){
-                    dist[adjnode]=wt+dis;
-                    pq.push({wt+dis,{adjnode,steps+1}});
+                if( wt+cost<dist[adjnode] && stops<=k){
+                    dist[adjnode]=cost+wt;
+                    pq.push({stops+1,{adjnode,cost+wt}});
                 }
             }
 
@@ -45,4 +45,4 @@ public:
            return dist[dst] !=1e9?dist[dst]:-1;
 
     }
-};
+};       //Time complexity E.Log(V) to E
