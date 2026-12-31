@@ -1,35 +1,78 @@
-class Solution {
-    void dfs(vector<vector<int>>&adj, vector<int>&vis, int s){
-        vis[s]=1;
-        for(int j=0; j<adj[s].size(); j++){
-            int node=adj[s][j];
-            if(!vis[node]){
-                dfs(adj,vis,node);
-            }
-        }
+class DisjoinSet{
+    public:
+    vector<int> rank,parent,size;
+    DisjoinSet(int n){
+        rank.resize(n+1,0);
+        parent.resize(n+1);
+        size.resize(n+1);
+        for(int i=0;i<=n;i++){
+        parent[i]=i;
+        size[i]=1;
+      }
+    }
+      int findUpar(int node){
+        if(node== parent[node])
+            return node;
+        
+      return  parent[node] = findUpar(parent[node]);
+      }
+
+  void unionByRank(int u, int v){
+    int ulp_u=findUpar(u);
+    int ulp_v=findUpar(v);
+
+    if( ulp_u == ulp_v)return ;
+
+    if( rank[ulp_u] < rank[ulp_v]){
+        parent[ulp_u]=ulp_v;
 
     }
-public:
-    int findCircleNum(vector<vector<int>>& a) {
-        int ans=0;
-        int n=a.size();
-        vector<vector<int>>adj(n+1);
-        for(int i=0; i<n; i++){
-        for(int j=0; j<n; j++){
-            if(a[i][j] !=0 && i !=j) {
-            adj[i].push_back(j);
-               }
-           } 
-        }
-        vector<int>vis(n+1,0);
-        for(int i=0; i<n; i++){
-            if(!vis[i]){
-                ans++;
-                dfs(adj,vis,i);
-            }
-        }
+    else if(rank[ulp_u] > rank[ulp_v]){
+      parent[ulp_v]=ulp_u;
 
-       return ans;
+    }
+    else {
+         parent[ulp_v]=ulp_u;
+         rank[ulp_u]++;
+
+    }
+  }
+
+  void unionBySize(int u, int v){
+    int ulp_u=findUpar(u);
+    int ulp_v=findUpar(v);
+
+    if( ulp_u == ulp_v)return ;
+    if( size[ulp_u] < size[ulp_v]){
+        parent[ulp_u]=ulp_v;
+        size[ulp_v]+=size[ulp_u];
+    }
+    else{
+        parent[ulp_v]=ulp_u;
+        size[ulp_u]+=size[ulp_v];
+    }
+}
+
+};
+class Solution {
+    
+public:
+    int findCircleNum(vector<vector<int>>&mat) {
+         int n=mat.size();
+          DisjoinSet ds(n);
+         for(int i=0; i<n; i++){
+            for(int j=0; j<n; j++){
+                if( mat[i][j]==1)
+                {
+                 ds.unionBySize(i,j);
+                }
+            }
+         }
         
+      int cnt=0;
+      for(int i=0; i<n; i++){
+        if(ds.parent[i]==i)cnt++;
+      }
+        return cnt;
     }
 };
