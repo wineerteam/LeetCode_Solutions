@@ -1,51 +1,65 @@
 class Solution {
 public:
-    int findTheCity(int n, vector<vector<int>>& edges, int dis) {
+    int findTheCity(int n, vector<vector<int>>& edges, int thdis) {
 
-        // ues flood fill algo and find all dist after that check dis <= cnt++ find min and 
-
-        // dist matrix
-        vector<vector<int>>dist(n,vector<int>(n,1e9));
-        for(int i=0; i<n; i++)
-        dist[i][i]=0  ; // i to i dist 0;
-
+        vector<vector<pair<int,int>>>adj(n);
         for(auto it:edges){
             int u=it[0];
             int v=it[1];
             int wt=it[2];
-            dist[u][v]=wt;
-            dist[v][u]=wt;
+            adj[u].push_back({v,wt});
+            adj[v].push_back({u,wt});
         }
 
-        // floyd Warshall
-        for(int k=0; k<n; k++){
-            for(int i=0; i<n; i++){
-                for(int j=0; j<n; j++){
-                    if(dist[i][k] !=1e9 && dist[k][j] !=1e9  ){
-                        dist[i][j]=min(dist[i][j],dist[i][k]+dist[k][j]);
+       
+       int ans=-1;
+       int mn=INT_MAX;
+
+        // apply dijsktra for all node n 
+        //  o(N*(E.LogV)) time complexity which is better wrt o(N^3)
+        for(int src=0; src<n; src++){
+
+            priority_queue< pair<int,int>,vector< pair<int,int>>,greater< pair<int,int>>>pq;
+            pq.push({0,src});
+            vector<int>dist(n,1e9);
+            dist[src]=0;
+
+            while(!pq.empty()){
+                auto it=pq.top();
+                pq.pop();
+                int node=it.second;
+                int dis=it.first;
+                
+                if(dis>dist[node])continue;
+
+                for(auto iter:adj[node]){
+                    int adjnode=iter.first;
+                    int adjwt=iter.second;
+                    if( adjwt+dis<dist[adjnode]){
+                        dist[adjnode]=adjwt+dis;
+                        pq.push({adjwt+dis,adjnode});
                     }
                 }
             }
+                int cnt=0;
+
+                for(int i=0; i<n;i++){
+                    if( i !=src && dist[i] <=thdis)
+                      cnt++;
+                }
+                if(cnt<=mn){
+                    mn=cnt;
+                    ans=src;
+                }
+            
         }
 
 
+      
 
-        int ans=-1; // node ke liye 
-        int mn=INT_MAX;
-        
-        for(int i=0; i<n;i++){
-            int cnt=0;
-            for(int j=0;j<n; j++){
-                if( i !=j && dist[i][j]<=dis)
-                cnt++;
-            }
-            if(cnt<=mn){
-                mn=cnt;
-                ans=i;
-            }
-        }
+
+
         return ans;
+        
     }
-};  
-
-           // time complexity is O(N^3) and space complexity is O(N^2)
+};
