@@ -2,18 +2,14 @@ class Solution {
 public:
     int findCenter(vector<vector<int>>& edges) {
         int n=edges.size();
-        vector<int>ans(1e5+1,0);
-        for(auto it:edges){
-            int u=it[0];
-            int v=it[1];
-            ans[u]++;
-            ans[v]++;
-        }
-        int mx=*max_element(ans.begin(),ans.end());
-        for(int i=0;i<1e5+1;i++){
-            if(ans[i]==mx)return i;
-        }
+    
+        int u1=edges[0][0],v1=edges[0][1];  
+        int u=edges[1][0], v=edges[1][1];
 
-return 0;
+        if( u1==u || u1==v)
+           return u1;  
+        
+        return v1;  
+
     }
 };
