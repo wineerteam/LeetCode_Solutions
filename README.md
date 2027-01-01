@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/wineerteam/DSA-LeetCode/tree/master/0733-flood-fill) |
 | [0740-delete-and-earn](https://github.com/wineerteam/DSA-LeetCode/tree/master/0740-delete-and-earn) |
 | [0741-cherry-pickup](https://github.com/wineerteam/DSA-LeetCode/tree/master/0741-cherry-pickup) |
+| [0827-making-a-large-island](https://github.com/wineerteam/DSA-LeetCode/tree/master/0827-making-a-large-island) |
 | [0846-hand-of-straights](https://github.com/wineerteam/DSA-LeetCode/tree/master/0846-hand-of-straights) |
 | [0875-koko-eating-bananas](https://github.com/wineerteam/DSA-LeetCode/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/wineerteam/DSA-LeetCode/tree/master/0877-stone-game) |
@@ -542,6 +543,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/wineerteam/DSA-LeetCode/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/wineerteam/DSA-LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/wineerteam/DSA-LeetCode/tree/master/0802-find-eventual-safe-states) |
+| [0827-making-a-large-island](https://github.com/wineerteam/DSA-LeetCode/tree/master/0827-making-a-large-island) |
 | [0841-keys-and-rooms](https://github.com/wineerteam/DSA-LeetCode/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/wineerteam/DSA-LeetCode/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/wineerteam/DSA-LeetCode/tree/master/1020-number-of-enclaves) |
@@ -601,6 +603,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/wineerteam/DSA-LeetCode/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/wineerteam/DSA-LeetCode/tree/master/0733-flood-fill) |
 | [0741-cherry-pickup](https://github.com/wineerteam/DSA-LeetCode/tree/master/0741-cherry-pickup) |
+| [0827-making-a-large-island](https://github.com/wineerteam/DSA-LeetCode/tree/master/0827-making-a-large-island) |
 | [0931-minimum-falling-path-sum](https://github.com/wineerteam/DSA-LeetCode/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/wineerteam/DSA-LeetCode/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/wineerteam/DSA-LeetCode/tree/master/1020-number-of-enclaves) |
@@ -655,6 +658,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/wineerteam/DSA-LeetCode/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/wineerteam/DSA-LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/wineerteam/DSA-LeetCode/tree/master/0802-find-eventual-safe-states) |
+| [0827-making-a-large-island](https://github.com/wineerteam/DSA-LeetCode/tree/master/0827-making-a-large-island) |
 | [0841-keys-and-rooms](https://github.com/wineerteam/DSA-LeetCode/tree/master/0841-keys-and-rooms) |
 | [1020-number-of-enclaves](https://github.com/wineerteam/DSA-LeetCode/tree/master/1020-number-of-enclaves) |
 | [1267-count-servers-that-communicate](https://github.com/wineerteam/DSA-LeetCode/tree/master/1267-count-servers-that-communicate) |
@@ -671,6 +675,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/wineerteam/DSA-LeetCode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/wineerteam/DSA-LeetCode/tree/master/0547-number-of-provinces) |
 | [0721-accounts-merge](https://github.com/wineerteam/DSA-LeetCode/tree/master/0721-accounts-merge) |
+| [0827-making-a-large-island](https://github.com/wineerteam/DSA-LeetCode/tree/master/0827-making-a-large-island) |
 | [1020-number-of-enclaves](https://github.com/wineerteam/DSA-LeetCode/tree/master/1020-number-of-enclaves) |
 | [1267-count-servers-that-communicate](https://github.com/wineerteam/DSA-LeetCode/tree/master/1267-count-servers-that-communicate) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/wineerteam/DSA-LeetCode/tree/master/1319-number-of-operations-to-make-network-connected) |
