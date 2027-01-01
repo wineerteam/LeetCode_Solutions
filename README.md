@@ -348,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/wineerteam/DSA-LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/wineerteam/DSA-LeetCode/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/wineerteam/DSA-LeetCode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/wineerteam/DSA-LeetCode/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/wineerteam/DSA-LeetCode/tree/master/0300-longest-increasing-subsequence) |
 | [0354-russian-doll-envelopes](https://github.com/wineerteam/DSA-LeetCode/tree/master/0354-russian-doll-envelopes) |
 | [0540-single-element-in-a-sorted-array](https://github.com/wineerteam/DSA-LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -1005,4 +1006,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/wineerteam/DSA-LeetCode/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/wineerteam/DSA-LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
